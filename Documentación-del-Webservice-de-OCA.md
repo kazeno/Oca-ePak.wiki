@@ -1,0 +1,1 @@
+Documento oficial más reciente del que tengo conocimiento (versión 1.8, de Junio 2017): https://docs.shippinggroup.net/wp-content/uploads/2019/03/OCA-e-Pak-Web-Services.pdf
