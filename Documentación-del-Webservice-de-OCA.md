@@ -1,1 +1,3 @@
-Documento oficial más reciente del que tengo conocimiento (versión 1.8, de Junio 2017): https://docs.shippinggroup.net/wp-content/uploads/2019/03/OCA-e-Pak-Web-Services.pdf
+# Documento oficiales que he encontrado sobre el webservice
+* Versión 1.10, de Marzo de 2021: [http://www5.oca.com.ar/ocaepak/help/OCA%20-%20e-Pak%20-%20Web%20Services.pdf](http://www5.oca.com.ar/ocaepak/help/OCA%20-%20e-Pak%20-%20Web%20Services.pdf)
+* Versión 1.8, de Junio 2017: [https://docs.shippinggroup.net/wp-content/uploads/2019/03/OCA-e-Pak-Web-Services.pdf](https://docs.shippinggroup.net/wp-content/uploads/2019/03/OCA-e-Pak-Web-Services.pdf)
