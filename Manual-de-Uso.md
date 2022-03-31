@@ -19,3 +19,11 @@ Esto indica que hay conexión con el servidor de OCA, mas no están funcionando 
 La causa generalmente es una de las siguientes:
 * algun producto del carrito tiene transportistas especificos asignados
 * está habilitada la gestión avanzada de stock pero no se han asignado aún los transportistas a cada almacén
+
+## No me da los precios correctos de envío el módulo
+
+El módulo utiliza los pesos y dimensiones registradas en todos los productos para solicitar al webservice de Oca una cotización para la operativa seleccionada. En caso de que falte alguno de estos datos, o que falle la conexión al webservice, el módulo utiliza las configuraciones por defecto que tiene registradas, por lo que en estos casos no hay forma de que los precios arrojados por el módulo sean los correctos.
+
+Antes de realizar la cotización, el módulo suma todos los volúmenes de los productos del carrito, y a ese total le agrega 1cm por lado para efectos de empaque. Esto se puede alterar, para aumentar o disminuir ese márgen extra, editando la constante PADDING del archivo ocaepak/ocaepak.php.
+
+Los precios que devuelve el webservice en general no incluyen IVA, por lo que es necesario agregarlo directamente al transportista si el precio de envío del checkout no lo está reflejando. Así mismo, la configuración del módulo incluye la opción de agregar un costo adicional a las cotizaciones, para el caso donde por algún motivo el webservice tiende a dar más bajas las cotizaciones de la realidad.
